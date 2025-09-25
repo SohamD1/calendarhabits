@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(pip install:*)",
+      "Bash(./venv/Scripts/pip install anthropic==0.18.1 httpx==0.25.2)",
+      "Bash(python:*)",
+      "Bash(./venv/Scripts/pip install icalendar)",
+      "Bash(./venv/Scripts/python -m app.main)",
+      "Bash(./venv/Scripts/uvicorn app.main:app --reload --port 8000)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
